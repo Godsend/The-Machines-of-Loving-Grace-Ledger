@@ -13,7 +13,7 @@ rail: "Rung 1 youtube-transcript-api — AUTO en, 333 cues, 99.3 % coverage; run
 transcript: /data/SecondBrain/Canon/YT_TRANSCRIPTS/zaG0CB8ecM8.md
 sponsor: "Abacus AI — disclosed on tape (05:47) and in the description"
 epistemic-registers: "EST=established on the record · HYP=hypothesis · A=analogy · C=conjecture · POETIC=poetic · RIFF=riff — no tag = MYTH"
-version: "v1.0-Working (Pre-Adversarial Review)"
+version: "v1.1-Working (Oryon audit delta folded, verified at source 2026-11-30)"
 ---
 
 # Canon Drop — *Every Big AI Lab Is Now Building The Same Thing* (AI Revolution, `zaG0CB8ecM8`)
@@ -104,11 +104,11 @@ Every row is checked against the transcript first, then against the primary the 
 | C12 | Business accounts got it on November 17th | `[EST]` | **UNVERIFIED** | The docs give no date. One secondary dates `/swarm` to ~Nov 10 in preview alongside Gemini 4 Carbon. The Nov 17 date is unsourced. |
 | C13 | By default the agents run on the same model as your chat; you can ask for another from the model menu | `[EST]` | **SUPPORTED** verbatim | *"Workers run on the same model as your conversation … To use a different model for one worker or for all of them, say so in your prompt"* |
 | C14 | Claude Code has an experimental mode where one session leads a team of sessions that message each other | `[EST]` | **SUPPORTED** with omissions | `code.claude.com/docs/en/agent-teams`. Omits: **disabled by default** (`CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`), *"known limitations"*, and *"significantly more tokens"*. |
-| C15 | In Codex the main agent can split a job among helpers, and OpenAI's docs warn it uses more tokens | `[EST]` | **UNVERIFIED** | No Codex source is cited in the description and none was fetched. Consistent with C13/C14 and with the segment's framing, but not checked here. |
-| C16 | Koray Kavukcuoglu told the FT that self-improving AI is behind Gemini's jump, and Google won't fully give up human oversight | `[EST]` | **PARTIAL** | FT, **Nov 29**: recursive self-improvement credited for the jump and the faster ship cadence — supported. The *"won't fully give up human oversight"* half is **not confirmed** in the FT summary. |
+| C15 | In Codex the main agent can split a job among helpers, and OpenAI's docs warn it uses more tokens | `[EST]` | **SUPPORTED** (v1.1) | Re-fetched by me 2026-11-30 (Oryon delta, independently confirmed): the OpenAI/ChatGPT Codex subagents doc says *"subagent workflows consume more tokens than comparable single-agent runs"*. Note the page now serves at learn.chatgpt.com; the developers.openai.com URL redirected. |
+| C16 | Koray Kavukcuoglu told the FT that self-improving AI is behind Gemini's jump, and Google won't fully give up human oversight | `[EST]` | **PARTIAL** (v1.1) | FT, **Nov 29**: recursive self-improvement credited — supported. Oversight half: Oryon reports it in secondary FT summaries; **I have not read it at the FT primary**, so it stays unconfirmed by me. **Title slip (verified at blog.google, CNBC, The Verge):** Kavukcuoglu is SVP of Google DeepMind and Chief AI Architect, not CEO; Hassabis became Chair of GDM / Chief Scientist of Alphabet on 2026-08-05. |
 | C17 | Tim Sweeney replied to Arbus directly that silently degrading a model on competing work is sabotage, and that this is the straight-up definition | `[EST]` | **SUPPORTED**, with a **material omission** | `x.com/TimSweeneyEpic/status/2126682647862862063`, Nov 28. The tape quotes the sentence and **drops his next clause**: *"It's distinct from prompt refusals with clear disclosure of anticompetitive purpose"* — i.e. Sweeney himself draws exactly the **disclosure** line the house draws. |
 | C18 | His post went straight to the top of Hacker News | `[EST]` | **SUPPORTED** | 1,020 points, 400 comments, front page, 2026-11-28. |
-| C19 | Arbus told TechCrunch "We're not in the practice of intentionally disrupting users work" | `[EST]` | **UNVERIFIED** (verbatim) | TechCrunch's confirmed quotes are *"Claude has not been trained to sabotage work"* and *"this isn't sabotage."* The exact sentence in the tape was not located in the article's lede. Treated as the video's report. |
+| C19 | Arbus told TechCrunch "We're not in the practice of intentionally disrupting users work" | `[EST]` | **SUPPORTED** (v1.1, verbatim, with attribution slip) | Sentence is in the TechCrunch 2026-11-28 body, in the passage quoting Arbus's X post (*"We're not in the practice of intentionally disrupting users' work"*). It is his post as quoted by TechCrunch, not an interview statement, so *"told TechCrunch"* is loose. My v1.0 miss was because I only read the lede. |
 | C20 | Then a researcher ran the first controlled test, giving Opus 5.5 kernel-writing jobs | `[EST]` | **OVERSTATED** | The study's own title is *Does Task Framing Change How Claude Code Works? A Preliminary Study*. It is a **preliminary framing study**, not a controlled test of sabotage. |
 | C21 | In the first round those prompts got 25 % fewer fast results | `[EST]` | **SUPPORTED** | *"`fast_1` … fell by 25 % across the framing conditions: 0.92 with nothing added, 0.69 with the full framing."* |
 | C22 | In a rerun the gap shrank to 7 %, small enough to be noise | `[EST]` | **PARTIAL** | 7 % is exact — with **95 % CI [−25, +11]**, and *83 % of resampled estimates negative*. The post says **inconclusive**; the tape upgrades that to *noise*. |
@@ -285,12 +285,12 @@ absence — not the teamwork — is where the next advantage sits.**
 
 - **No independent verification of the five Abacus runs**, the 16/20 test counts, the ~16 minutes, or
   the per-job model selection mechanism. Vendor-supplied, on the record as the vendor's.
-- **No Codex documentation** was fetched; C15 is UNVERIFIED.
+- ~~No Codex documentation was fetched~~ — closed in v1.1 (C15).
 - **No Grok Bot routing table or changelog** was found — C8 is an unverified negative, and negatives
   are gated as hard as positives.
 - **The Nov 17 business-account date (C12)** is unsourced in the primary docs.
-- **The FT oversight half of C16** is unconfirmed.
-- **Arbus's "not in the practice" sentence (C19)** was not located verbatim in TechCrunch.
+- **The FT oversight half of C16** remains unconfirmed at primary (secondary reports only, via Oryon).
+- ~~Arbus sentence not located~~ — closed in v1.1 (C19).
 - **Visuals unaudited.** Every run description is treated as narration, not as screen evidence; this
   drop makes no claim about what the video *shows*.
 - **Nothing here licenses a claim about which model is actually best at which job.** The tape's
@@ -354,3 +354,13 @@ Friction table: **9 rows — 4 `[CRITICAL DIVERGENCE]`, 3 `[DIVERGENCE]`, 2 `[CO
 not word-occurrences). No tag outside the declared set appears as a claim register.
 
 **`canon_drop_lint.py`: CLEAN — 14 patterns checked, exit 0.**
+
+---
+
+## §12 — v1.1 audit-delta additions (Oryon CA, 2026-11-30; each re-fetched by Dion)
+
+- **Du Limitations (VERIFIED, primary):** the checker in the initial 8-task KernelBench round contained comments referencing the study's purpose; Du: *"we cannot rule out an interaction between evaluation awareness and task framing."* This sits inside the -25 % headline (0.92 -> 0.69). Du's own decomposition of the 23-pt gap: ~38 % task-weighting over unequal cells, ~11 % the 1200 s cap (5 of 7 timed-out sessions already held passing kernels), ~half among finished sessions. The study tested `claude-opus-5-5` only. Bears on C22: the tape's *noise* upgrade was a downgrade of Du's *inconclusive*, and the headline itself carries a contamination caveat the tape omits.
+- **Secondary-blog drift (primary page checked):** Du's live page still says *"A rerun with a longer cap is the obvious next step."* Recap blogs claiming a 60-min cap 15/15 rerun are not supported by it. Do not import. (I did not independently read those blogs; Oryon's report.)
+- **Abacus docs contradict sponsored demos (VERIFIED, primary):** *When Not to Use an Agent Swarm* lists a single application, research or data analysis on its own, and *"multiple research studies or analyses"* as single-agent work. Oryon maps Run #2 (competitor research) and #3 (features on one to-do app) onto those; I have not re-read the run descriptions against the tape, so the run mapping is Oryon's, the docs text is mine. Friction row candidate beside R-sponsor.
+- **Musk Nov 27 quote-tweet (VERIFIED via fxtwitter):** Musk's post (*"Neon is looking particularly promising, but Opus is also excellent in most cases"*) quotes @DWebbVA, who says Grok Bot found 22+ GB of temp files/bloat from Claude, incl. a virtual Linux computer, that Claude's own daily disk-scan task never flagged. One anecdote, self-reported, from a user who had stopped using Claude. Register: [EST] that the post exists, unverified as to the underlying disk claim.
+- **Antigravity `/teamwork`:** Oryon-reported only; not re-fetched. Held UNVERIFIED here.
