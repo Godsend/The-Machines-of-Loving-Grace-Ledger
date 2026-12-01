@@ -166,3 +166,13 @@ Ranked by cost:
 **Verdict.** Strongest point: the identity and gate are **unambiguous and captured from inside the authenticated session** — id verified before reading, `UNPLAYABLE`/`sponsors_only_video` with no `streamingData` and no caption list, and the transcript panel genuinely absent (menu = only "Report"). Weakest joint: **transcript coverage is zero** — the entire content layer sits behind a members-only entitlement that neither the browser's own logged-in session nor any client variant could cross, so nothing in this file can speak to what the video argues. Per the parent's directive this is an acceptable outcome: recorded as a **DEFER** with the reason, **not** as a drop.
 
 No existing drop file was modified. No transcript was written. No content was invented. No EILT mapping was forced. **CANON_INDEX was deliberately NOT touched** (a DEFER files no index row until/unless a real transcript drop is produced).
+
+---
+
+## ADDENDUM — 2026-12-01, append-only. Status UNCHANGED: still DEFER.
+
+**This file's ruling is not superseded and nothing above is edited.** `KN2Uxyif9QA` was re-tested on 2026-12-01 and remains **members-only** — rung 1 `VideoUnplayable` (*"Join this channel to get access to members-only content like this video, and other exclusive perks."*), rung 2 yt-dlp identical error at extraction. F-KN2-1 is **still open**, not falsified: the member window has not expired 8 days on.
+
+**One thing changed in the corpus, and this is the only reason for the addendum:** the §4 "likely resolution path" — the public sibling `jCutz701TGo` — has now been **transcribed and filed as its own intake**, at `drops/KN2Uxyif9QA_could_ai_find_physics_we_cant_understand_2026-12-01.md`. It was read via the CDP transcript panel (140,995 chars, 944 segments, 0:00→2:05:24 of 7,533 s).
+
+That new drop **does not** claim to be this id, and this file's §4 warning is still correct: the two are **170 s apart** (7,533 s public vs 7,363 s member) and are **not verified identical**. A future intake that finds the 2026-12-01 drop should read its provenance block before treating it as coverage of `KN2Uxyif9QA` — it is coverage of the *episode*, not of *this cut*. F-KN2-3 stands unchanged: if an entitled account ever shows the member cut is the identical cut, revisit that ruling; until then, do not copy quotes across the two ids.
