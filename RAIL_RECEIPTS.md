@@ -18,3 +18,4 @@ a missing receipt is a failed check, not a quiet night.
 | 2026-11-28T02:30:10+00:00 | findings-delivered | nitro |
 | 2026-11-29T02:30:34+00:00 | findings-delivered | nitro |
 | 2026-11-30T02:30:12+00:00 | findings-delivered | nitro |
+| 2026-12-01T02:30:12+00:00 | findings-delivered | nitro |
