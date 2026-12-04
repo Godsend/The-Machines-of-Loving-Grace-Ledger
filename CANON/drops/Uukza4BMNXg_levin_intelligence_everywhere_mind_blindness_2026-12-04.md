@@ -30,6 +30,8 @@ dedupe_verdict: 'NEW. `grep -c Uukza4BMNXg` = 0 on CANON_INDEX.md and 0 across C
 status: 'Working drop (pre-adversarial). Local only — no GitHub push, no NotebookLM, no rclone, no TTS, no outbound send.'
 ---
 
+> **READ THIS FIRST — correction pointer, added 2026-12-04.** An adversarial pass is appended at the END of this file (section "Adversarial pass — 2026-12-04", line 226 onward, with a 14-row correction ledger). The text between here and that section is the original draft and is deliberately left unedited, so some of it is now known to be wrong. Before citing anything below, check the ledger. Known problems: the xenobot gene figure belongs to anthrobots (claim C26 is MISATTRIBUTED); the sorting-algorithm results are partly published already (§3.3 OVERSTATED); two quotes are defective (L86 reverses clause order, L169 is a paraphrase written as a quote); the receipt's span count (106 / 89) and the timestamp convention do not reproduce (68 of 73 stamps are more than 5 s off, median 31 s); divergence rows M2, M5 and M6 are overstated or partly manufactured; M7, M9 and "continuum is empirical" are too generous to the speaker. Treat the appended ledger as authoritative where the two conflict.
+
 # Canon Drop — `Uukza4BMNXg` — Levin on the continuum, the interface, and the refusal to bound
 
 **Date:** 2026-12-04 · **Filed by:** Dion
@@ -220,3 +222,188 @@ The same structure recurs in the safety argument. If the technology goes well, t
 - **Not citable for:** any consciousness claim (he declines on tape); the light cone's metric (none is given); the newer sorting-algorithm results (unpublished as of the tape); the xenobot gene figure (not re-verified here); anything about "mind-blindness" (the word is not on the tape); the host's historical illustrations.
 
 *Draft filed by Dion (ClawHorde backend) | status: pre-adversarial working draft | local only.*
+
+---
+
+## Adversarial pass — 2026-12-04
+
+**Standing of this section.** Appended to a pre-adversarial draft; the text above is unedited. Where a finding contradicts an earlier line, the correction is recorded here and the line number is named. No other file was touched. Method: the caption JSON at `/home/godsend/.hermes/profiles/dion/cache/scratch/Uukza4BMNXg_cap.json` (2,379 cues, last cue 5,174.4 s + 3.5 s) was re-read and re-normalised from scratch (lowercase, alphanumerics only, whitespace collapsed). Primaries were opened on 2026-12-04 and are cited by the URL actually loaded. Registers and the verdict vocabulary are the drop's own. Double quotes in this section are of exactly three kinds and are labelled in place: verbatim tape, verbatim primaries (named with the URL opened), and quotations of this drop's own earlier text (line-referenced). No new tape attribution is made here, and the ellipsis-spliced forms reproduced in the table below are reproduced *as the drop's spans*, not as tape.
+
+**Headline.** The drop's substance survives. Its *receipts* do not all survive: the quote-gate arithmetic does not reproduce, one spliced quote reverses clause order, 68 of 73 checkable timestamps are off by more than 5 s, and the Not-citable section is wrong in both directions — the xenobot figure is an anthrobot figure, and the "unpublished" sorting result is largely published. Four critical-divergence rows are re-graded below; two of them (M5, M6) are arguing with a position Levin does not hold.
+
+### A. Quote gate, re-run independently
+
+Re-extraction of the body (everything after the frontmatter, line 32 onward): **111 double-quoted spans; 90 are literal contiguous substrings of the tape after normalisation; 21 are not.** Of the 21, classified by hand:
+
+| class | n | lines |
+|---|---|---|
+| tape quotes shortened with an ellipsis | 6 | 86, 88, 112, 169, 172, 175 |
+| quotations from *Ingressing Minds* (paper, not tape) | 3 | 82, 132, 167 |
+| title/framing strings whose absence is the finding | 5 | 56 (×2), 140 (×2), 220 |
+| house labels and house paraphrases, not presented as speech | 7 | 170, 171, 174, 175 (×2), 206, 207 |
+
+The seven long spans the operator flagged are a subset of the nine long non-hits (the other two, L167 and L171, are visibly a paper fragment and a house label). Span by span:
+
+| line | span | literal result | what it is | verdict |
+|---|---|---|---|---|
+| 82 | "The right question about any mind is 'what kind, and how much', not 'whether' it is conscious or intelligent." | miss | verbatim from *Ingressing Minds* §3, third paragraph; quote glyphs differ, wording does not | **PAPER, not tape — correctly outside the tape gate; use verified** |
+| 86 | "It isn't behavior on top physics down here … I think it's behavior science all the way down" | miss | both halves are verbatim, but the tape order is the reverse: "I think it's behavior science all the way down" at 1,433.8 s, then "It isn't behavior on top physics down here" at 1,437.4 s | **REAL DEFECT — the splice reconstructs a sentence order the tape does not have. Corrects line 86.** |
+| 88 | "modulo one thing … it's a two-way IQ test" | miss | tape: "modulo one thing that it's a two-way IQ test", one cue at 2,261.8 s; ellipsis drops one word | **BENIGN compression** |
+| 112 | "not a result. It's an assumption … completely unwarranted" | miss | tape: "That's not a result. It's an assumption. It's an axiom that some people use and I think it's completely unwarranted." Order preserved | **BENIGN compression** |
+| 169 | "60 years … didn't discover this" | miss | tape: "what 60 years more of every CS 101 student look playing with bubble sword didn't discover this" | **QUOTE-SHAPED PARAPHRASE — and line 96 of this same drop says the sentence is too broken to quote. Internal contradiction. Corrects line 169.** |
+| 172 | "It's not about redistributing a limited small amount of compassion … You got to grow the pot" | miss | tape: "it's not about redistributing a limited small amount of compassion that you can muster. You got to grow the pot." Order preserved | **BENIGN compression** |
+| 175 | "there's no such thing as a pure machine. There's no such thing as a not a machine … It's all a continuum" | miss | tape inserts one clause about Richard Watson between the second and third sentences; order preserved | **BENIGN compression** |
+
+**Verdict: 0 fabricated tape quotes, 1 order-reversed splice (L86), 1 paraphrase presented as a quote (L169), 5 legitimate compressions.** So the operator's judgement that the seven are "drop prose and labels" is refuted span by span: six are tape, one is a paper quote, none is prose or a label.
+
+**Corrects line 215.** The receipt there ("106 spans extracted; 89 are tape spans and 89/89 HIT") does not reproduce: my body extraction gives 111 spans and 90 literal hits. The reason is visible in the method: normalising punctuation turns an ellipsis into a word boundary, not a wildcard, so a spliced quote cannot pass a contiguous-substring gate. The earlier gate must have split on the ellipsis or dropped it. Either method can be defended, but the stated method and the stated result are not the same method. A gate that reports 89/89 while six of its spans are spliced is measuring the halves, not the span.
+
+**Corrects line 23 (frontmatter).** "Every stamp below is the cue start of the matched token sequence" is false as a description of the file. Of 73 quote-and-stamp pairs that can be checked mechanically, **68 sit more than 5 s from the cue containing the quoted words; median error 31 s; maximum 106 s; 40 are later on the tape than the stamp and 28 earlier.** Spot checks against the `_ts.txt` file agree with the caption JSON, not with the drop (e.g. "strong claims about consciousness" is at 36:03, not 35:10). The stamps are navigational estimates, not cue starts. They should be relabelled as approximate or regenerated; the quotes themselves are unaffected.
+
+**Title check, corrected.** The header's word-count is right — "blindness", "mind-blindness" and "intelligence everywhere" are all absent from the tape — but the inference drawn from it is too strong. At 2,685–2,725 s Levin names the exact binary the title names: the only two permitted positions are that evolution is "completely blind and stupid" or that a hyper-intelligence is guiding it, and he says he leans on the continuum view to refuse both. "Blind" occurs four times in that passage, once as "these blinders on". The title is therefore a **paraphrase of Levin's own framing**, not a channel invention and not a near-miss. **C31 should read: MISATTRIBUTED as a quotation, SUPPORTED as a paraphrase. Corrects lines 56 and 140.**
+
+### B. The two primaries the drop declined to verify
+
+**1. Xenobot gene figure — the number is real, the animal is wrong.**
+
+- Opened: Gumuskaya, Davey, Srivastava, Bender, Pio-Lopez, Hazel & Levin, *The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots*, Advanced Science 12(31):2409330 (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12376695/. It reports: "Out of 22 518 transcripts, 8992 showed significant up- or downregulation." The subject is **anthrobots**, made from adult human airway epithelial cells, not xenobots.
+- Opened: Pai, Pio-Lopez, Sperry et al., *Basal Xenobot transcriptomics reveals changes and novel control modality in cells freed from organismal influence*, Communications Biology 8:646 (2025), https://www.nature.com/articles/s42003-025-08086-9. It reports **537 uniquely upregulated transcripts** after epidermal subtraction and human-ortholog mapping, **1,962 up and 5,053 down out of 28,009 transcripts**, enrichment in "sensory perception of sound and mechanical stimuli", and experimental confirmation that xenobots respond to acoustic vibration.
+- The tape at 4,673.6 s says "xenobots and anthrobots express 9,000 plus genes as half the genome differently". Levin himself merges the two systems; the drop then narrows the merged claim to xenobots alone.
+
+**Verdict: C26 is MISATTRIBUTED.** The 8,992-of-22,518 figure belongs to anthrobots (Gumuskaya et al.); the xenobot figure is 537 uniquely upregulated (Pai et al.), with the larger 1,962/5,053 counts before epidermal subtraction. The sound-perception claim *is* xenobot, and is confirmed. **Corrects lines 135 and 220.** The prior drop's resolution to 8,992 of 22,518 was bibliographically correct and biologically attached to the wrong biobot.
+
+**2. Newer sorting-algorithm results — the published paper already contains them.**
+
+- Opened: Zhang, Goldstein & Levin, *Classical sorting algorithms as a model of morphogenesis*, Adaptive Behavior 33(1):25–54 (2025), https://dl.acm.org/doi/abs/10.1177/10597123241269740. The abstract reports "the ability to temporarily reduce progress in order to navigate around a defect, and unexpected clustering behavior among elements in chimeric arrays consisting of two different algorithms."
+- The tape's newer claim at 4,514–4,570 s is narrower: if the sort is made noisier, does clustering go up or down? Levin presents that as a question the lab is investigating, not a result.
+- I could not find a primary for that follow-up. Searched: the Levin lab preprint page (https://drmichaellevin.org/publications/preprints.html — only the 2023 OSF version of the same paper), a bioRxiv site search for Levin plus sorting algorithms, and the Springer/ACM records. **No primary located; say so plainly.**
+
+**Verdict: §3 item 3 is OVERSTATED.** Clustering and delayed gratification are in the published 2025 paper, not unpublished. What is unpublished is the noise-versus-clustering perturbation. **Corrects line 154** (and line 217's "paper unread" — it is now read at abstract level).
+
+### C. The two named primaries, opened
+
+**Doctor, Witkowski, Solomonova, Duane & Levin, *Biology, Buddhism, and AI: Care as the Driver of Intelligence*, Entropy 24(5):710 (2022)** — https://www.mdpi.com/1099-4300/24/5/710. Author order and venue match the drop exactly. It is a **Concept Paper**, not an empirical study, and it says the size of an agent's goal space (its cognitive light cone) is "an invariant that tightly links intelligence and compassion"; it treats the light cone as a schematic, "not meant to represent the spatial extent of sensing or effector range"; and it concludes that "care translates into intelligence". The drop's use is bibliographically clean and its "goal-space size, not consciousness measure" reading is right. But **M1's claim that a proportionality is something "he would not sign" is too strong**: Levin co-signed a paper that asserts a tight link between goal-space scale, intelligence and compassion, and whose programme is the deliberate expansion of that boundary. What he declines is a *measured* proxy and a consciousness reading, not proportionality as such. **Corrects line 167.**
+
+**Levin, *Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments*, Philosophies 11(5):161 (2026)** — https://www.mdpi.com/2409-9287/11/5/161, published 9 September 2026, 53 pp. The quoted sentence appears verbatim in §3: "The right question about any mind is 'what kind, and how much', not 'whether' it is conscious or intelligent." The second quotation, "not explicitly in the algorithm", is from the **Figure 14 caption**, not from body prose; the drop's citation "Ingressing Minds §" is imprecise on that point. The paper's own falsification condition (§1(i)) is explicit, which matters for §5 below. The companion *Mind Everywhere* series is confirmed (Levin & Resnik, Biological Theory 21:242–277 and 263–277, 2026, https://link.springer.com/article/10.1007/s13752-025-00524-5). **Use matches the papers; one citation is to a caption rather than a section.**
+
+### D. Section 5 and the four critical rows, attacked
+
+**§5, "Why the tape's own criterion cannot fail".** The critique of the two-way IQ test is **SUPPORTED**: on the tape the negative branch is assigned to the observer's imagination, and the drop's own quoted self-assessment ("I think our basic sort of default ability to guess that is extremely low") makes the test weaker, not stronger. Two problems:
+
+1. **The safety paragraph is a strawman.** "If the technology goes well, the programme worked; if it goes badly, we did not do the programme" is not Levin's argument. On tape he gives a forecast ("I'm not a doomer"), a capability claim ("We can suppress them when we need to") and a historical analogy (viruses, weapons, bad economics). None of those is a conditional that absorbs both outcomes. The self-sealing charge belongs to the interiority test only. **Verdict: MISATTRIBUTED. Corrects line 186.**
+2. **"No observation is specified that would count against it" is too harsh for the programme as a whole.** *Ingressing Minds* §1(i) specifies a falsifier in so many words: if concerted work finds no quantifiable input from the pattern space beyond conventional accounting and yields no new capabilities, the framework can be abandoned. On tape the named test is perturbational experiment. The correct statement is narrower: no *negative result about interiority* is specified, because every negative is reassigned to the observer.
+
+**M2 (observational versus perturbational).** Real as a rail reminder, **overstated as a critical divergence**. Levin's target is deciding whether a system is cognitive and what its goals are. The pipeline does not decide that; it grades what was said and whether the summary is faithful. The row's hypothetical — "a drop that claims to have 'mapped' a diverse intelligence" — has no instance in this drop, and §4's "mapping" is claims-onto-EILT, not ontology. The row says something true and then charges the house with a claim the house does not make. **Re-grade: DIVERGENCE.**
+
+**M3 (no bounds in hand).** Real for **behavioural ceilings**, not for **thermodynamic or computational bounds**, and the row half-admits this in its own either/or before keeping the CRITICAL label. Levin's "way too early to bound any of it" is about what these systems can do; his catalogue of harm in the same conversation ("it doesn't have to be AGI") is a failure-mode claim of exactly the kind the house catalogues, and he does not deny it. The row is also **selectively quoted**: at 4,495 s he says "I don't have any claims to say" these systems have long-term planning, which is a symmetric refusal of the hype side and is omitted from §1. **Re-grade: CRITICAL for behavioural predictions only; DIVERGENCE for the rest.**
+
+**M5 (bow-tie).** The divergence is real but the stated reason is not Levin's. He says the interface is "almost certainly going to be lower dimensional than the two ends". He does not say it is **lossy**. A low-dimensional projection can be near-lossless for the task in hand, and zero reflection at a narrow channel is perfectly compatible with the house's impedance picture: a narrow pipe can be matched. The genuine disagreement is **bandwidth maximisation versus task-specific joint encoding**, which is narrower and more useful than "Γ = 0 is not the target". The magic-square example is about a shared encoding, not about necessary information loss. **Verdict: OVERSTATED; "the sharpest one in the table" is not earned.** The row also carries register A while asserting an EST claim about interfaces.
+
+**M6 (the growable pot).** Mostly **manufactured**. Levin's "You got to grow the pot" is about the scope of moral concern — the 2022 paper's Bodhisattva programme of expanding the cognitive boundary — not about attentional throughput per unit time. The house's budgets are about attention, verification and compute. A person can hold a wider circle of concern and still have a fixed hourly attention span; the two claims are not on the same axis. The row renames care as "verification capacity" and then reports a disagreement about "the structure of the resource". The proposed test (does widening the tracked set degrade high-end care) tests the house's budget claim; it does not test Levin's. **Re-grade: DIVERGENCE, and the row must name which resource it means.**
+
+**Too harsh to Levin:** (i) M1, by denying a proportionality his co-authored paper asserts; (ii) M3, by quoting only the anti-bound half and omitting his refusal of the hype half; (iii) M6, by turning a claim about the scope of care into a claim about attention bandwidth; (iv) §5, by attributing a self-sealing safety conditional he never states.
+
+**Too generous to Levin:** (i) M7, calling "it doesn't have to be AGI" "independent corroboration of the risk axis" — it is a commonplace, and it corroborates the narrow claim that capability is not required for harm, not the house's smart-relay mechanism; (ii) M9, labelling the boundary reconciliation CONVERGENT when the row itself says the reconciliation is "ours, produced after the fact"; (iii) §1's header phrase "the continuum is empirical", when the tape offers a stance and no measurement; (iv) C4, treating "the tools port across disciplines and across substrates" as consistent with the published sorting work, which is a simulation of one substrate family, not cross-substrate porting.
+
+### E. Vocabulary read toward the house thesis — demotions
+
+| line | claim as written | why it is a house reading | demotion |
+|---|---|---|---|
+| 167 | M1: "The honest borrowing is a **rank ordering on goal-space size**" | The 2022 paper's light cone is explicitly a schematic, not a ranking instrument; Levin supplies a scale, not an ordering procedure | **HYP → C** |
+| 173 | M7: "independent corroboration of the *risk axis*" | Levin asserts that harm does not require general intelligence; he does not corroborate a mechanism, and "risk axis" is house vocabulary | **EST → HYP** |
+| 175 | M9: "**CONVERGENT** with a live fracture … Those are compatible" | The compatibility is the house's reconciliation, admitted in the same row; Levin's "not a natural kind" is a deflation, not a convergence | **CONVERGENT → DIVERGENCE in form only** |
+| 174 | M8: "the only part of our practice that survives his critique intact" | Flattering self-description; the critique also survives against the lint's own ontology claims | **EST → RIFF** |
+| 56 | "the continuum is **empirical**" | Levin argues it as the null hypothesis and a research stance; no measurement of the continuum appears on tape | **EST → HYP** |
+
+### F. What would change a verdict
+
+| # | finding | would change if |
+|---|---|---|
+| F1 | Quote-gate receipt does not reproduce | a gate is published that treats ellipsis as a wildcard and says so, and still reports its span count |
+| F2 | L86 splice reverses clause order | the drop splits it into two quotes in tape order, or shows a cue where the reversed order occurs |
+| F3 | Timestamps are estimates, not cue starts | the stamps are regenerated from the cue containing each span and land within 5 s |
+| F4 | 8,992/22,518 is anthrobots, not xenobots | a xenobot paper is produced that reports that exact pair; the two papers above say otherwise |
+| F5 | Clustering and delayed gratification are published | a dateable preprint of the 2025 paper is shown to post-date the tape, or the abstract is shown to describe a different experiment |
+| F6 | M1 is too harsh on proportionality | Levin is shown to have disclaimed the 2022 paper's link between goal-space scale and intelligence |
+| F7 | §5's safety paragraph is a strawman | a tape span is produced in which Levin makes the outcome-absorbs-all conditional |
+| F8 | M2 is a truism, not a critical divergence | an actual drop is produced that claims ontological mapping from transcript observation |
+| F9 | M3 holds only for behavioural ceilings | Levin is shown to deny thermodynamic or computational bounds as such, not merely capability ceilings |
+| F10 | M5's "lossy" is the drop's word | a tape span is produced in which Levin says information is lost, or that zero reflection is impossible |
+| F11 | M6 conflates care with attention | Levin is shown to claim that moment-to-moment attentional throughput is unbounded |
+| F12 | M7 overstates corroboration | the house's smart-relay mechanism is shown to be entailed by "it doesn't have to be AGI" |
+| F13 | Vocabulary demotions | Levin's own text is shown to use "rank ordering", "risk axis" or "natural kind" in the house's sense |
+| F14 | "Levine's" at line 88 is a name error | not applicable; it is a typo and should read "Levin's" |
+
+### G. Corrections ledger
+
+| earlier line | earlier claim | correction recorded here |
+|---|---|---|
+| 23 | every stamp is the cue start of the matched token sequence | 68 of 73 checkable stamps are more than 5 s off; median 31 s, max 106 s. Approximate at best |
+| 86 | reversed clause order presented as tape order | tape order is "I think it's behavior science all the way down" then "It isn't behavior on top physics down here" |
+| 88 | "Levine's interiority criterion" | "Levin's". Name error |
+| 135 | C26: xenobots express ~9,000 genes differently | the 8,992/22,518 figure is anthrobots (Gumuskaya et al. 2025); xenobots are 537 uniquely upregulated (Pai et al. 2025) |
+| 154 | newer clustering and degrees-of-freedom results are unpublished | clustering and delayed gratification are in the published Adaptive Behavior 2025 paper; only the noise-versus-clustering follow-up is unpublished |
+| 167 | M1: the proportionality is a claim he would not sign | he co-signed a tight link between goal-space scale, intelligence and compassion in Entropy 2022; what he declines is measurement and the consciousness reading |
+| 169 | "60 years … didn't discover this" in quotes | a paraphrase; line 96 of this drop already says the sentence is too broken to quote |
+| 186 | the safety claim is self-sealing as stated | not his argument; the self-sealing charge holds for the interiority test, not for the forecast or the manageability claim |
+| 215 | 106 spans; 89 tape spans; 89/89 HIT | 111 body spans; 90 literal hits; 6 ellipsis splices, 1 of them order-reversed |
+| 217 | Zhang, Goldstein & Levin, paper unread | read at abstract level; it already reports clustering and delayed gratification |
+| 220 | xenobot gene figure not re-verified; newer sorting results unpublished | both now verified; see lines 135 and 154 corrections above |
+| 56, 140 | the title's framing is absent from the tape; C31 MISATTRIBUTED | "blindness" is absent, but Levin states the same binary ("completely blind and stupid") at 44:45–45:25; the title is a paraphrase, not an invention |
+| 171 | M5: two agents can cooperate "while neither models the other at all" | Levin & Lyons 2026 describe the price system as a *shared model* of relative scarcities; the magic-square pair share the sum-to-fifteen encoding. Neither models the other's ontology; both run the same low-dimensional model |
+| 172 | M6: care/concern is expandable, against the house's budget | the companion BioSystems 2023 paper states that scope can be expanded "but there is, it seems, always a limit" and that care "does not grow linearly". The fork is about the ceiling, not its existence |
+
+**Unresolved, flagged rather than corrected.** The header says Garfield "opens and closes the episode". The close is verifiably his promo block (last 80 s). The open is a cold open in the guest's voice ("as scientists and philosophers, we owe people a defensible story"), and the caption rail carries no speaker names, so "opens" is not supportable from this tape. Recommend "closes; the opening is a cold open, speaker inferred".
+
+### H. Late material: the show notes, two companion papers, and the public comment
+
+Added after the operator supplied the episode page (https://www.humansontheloop.com/p/h-42, fetched 2026-12-04). This section does not reopen A–G; it adds checks the show notes make possible.
+
+**H1. Two papers, not one — and the drop cites one of them.** The page's Mentioned Resources list Witkowski, Doctor, Solomonova, Duane & Levin, *Toward an ethics of autopoietic technology: Stress, care, and intelligence*, BioSystems 231:104964 (2023), https://www.sciencedirect.com/science/article/pii/S0303264723001399. That is a **different paper** from the drop's Entropy 24(5):710 (2022), with the same five authors in a different order. The 2022 paper's thesis is the cognitive light cone as an invariant linking intelligence and compassion; the 2023 paper's thesis is a stress-care-intelligence loop for biological, technological and hybrid agents, with the light cone as one component. On tape Levin says the paper was "on expanding the cognitive flight cone", which is the 2022 thesis; the author order he speaks puts Olaf first, as the 2023 paper does, while the 2022 paper lists Doctor first. **Verdict: the drop's Entropy citation is bibliographically correct and is the better match for the light-cone claim; it is incomplete rather than wrong.** Both should be cited, and the 2023 paper should be named as the companion.
+
+For M6 the 2023 paper is decisive, and it cuts against the drop. It says: "we may be able to expand our scope to some extent, and sometimes dramatically, but there is, it seems, always a limit", and "Care also does not grow linearly". Levin's co-authored position is therefore **expandable but bounded and sublinear**, not the unbounded "grow the pot" the row sets against the house's budget. **M6 re-graded again: the binary is wrong in both directions. There is a real disagreement about where the ceiling sits and how fast care scales, not about whether a ceiling exists. Corrects line 172.** This also strengthens the category-error point in D: the row's "expandable versus budgeted" framing is not a choice Levin's own papers present.
+
+**H2. *Selves As Perspectives* — a better-sourced bodhisattva-AI proposal, not a vindication of Goertzel.** Opened: Doctor, Witkowski, Colognese, Ishihara & Levin, *Selves as Perspectives: From Biological Life to Superintelligence and a Bodhisattva Project*, PsyArXiv preprint, first posted 2 October 2025, https://osf.io/preprints/psyarxiv/s56zu. It argues that selves are active perspectives distinguished by their perceived objects; that the model covers evolved, engineered and hybrid agents; that perspectives range over physical objects and over contents of a pattern space containing low- and high-agency forms; that this "opens pathways for AGI development" which do not depend on biological self-construction; and that such agents are "in principle capable of responding to stress challenges with universal care". It is explicitly a **Bodhisattva Project** for superintelligence, with Levin as co-author and a citable preprint.
+
+The drop does **not** mention it, and the tape does not either. It matters only sideways, for `853Ssnm7oGU_closer_to_truth_hughes_self_merge_ai_2026-12-01.md`: Hughes is recorded there as saying Goertzel proposed "bodhisattva" AI, and that drop could not find the word in Goertzel's 2004 text. This preprint is a better-sourced bodhisattva-AI proposal — explicit in the title, explicit about AGI, five named authors — but it is **not Goertzel**, so it does not rescue the Hughes attribution. It supplies a different and stronger citation for the idea. The Hughes drop is not edited here; this is a note for its next pass.
+
+**H3. The other resources, and which drop claims they could check.** None of these was opened except the cognitive-glues paper in H4.
+
+| show-note resource | drop claim it could check | status |
+|---|---|---|
+| Rouleau & Levin, *Brains and where else? Mapping theories of consciousness to unconventional embodiments*, Phil. Trans. R. Soc. A 384(2320):20250082 | C11, C16, and the §3 claim that the tape makes no consciousness claim | not opened; would test whether the published taxonomy claims more than the tape |
+| Watson, Levin & Lewens, *Evolution by natural induction II*, R. Soc. Interface 15(6):20250036 | C27 (Watson's natural induction as the serious alternative to random mutation) | not opened; this is the primary the drop lacks for C27 |
+| Levin, *Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future*, Adv. Intell. Syst., doi 10.1002/aisy.202401034 | C17–C21 (LLM epistemics, orthogonality speculation) | not opened; the published statement of the tape's LLM argument |
+| Faggella, *Unfolding New Paradigms of Posthuman Intelligence* (podcast) | none | secondary interview; no evidentiary weight |
+| Levin & Lyons, *Cognitive glues* | M5, the markets chapter | opened; see H4 |
+
+**H4. Cognitive glues, and the chapter the drop left out.** Opened: Levin & Lyons, *Cognitive glues are shared models of relative scarcities: the economics of collective intelligence*, Phil. Trans. R. Soc. A 384(2320):20240528, published 14 May 2026, https://royalsocietypublishing.org/rsta/article/384/2320/20240528/481688/Cognitive-glues-are-shared-models-of-relative. It models the economy as a collective intelligence and identifies the price system as its cognitive glue: a shared model of relative scarcities that lets members form mutually compatible plans, and a generic template for cognitive glues generally. It explicitly distances itself from the Market Mind Hypothesis, which treats the market as a conscious cognitive entity.
+
+The drop makes **no market claim at all** — "market" does not appear anywhere in the body above this appendix, and the 55:47 chapter is absent from §1–§4. That is a coverage gap, not an error, and it is worth naming because the chapter is the tape's own worked example of the bow-tie: Levin describes price signalling as "the dimension reduction" through which members reach "mutual compatibility between the cognitive agents". That is the M5 argument in an economic register, and it is better evidence for it than the tic-tac-toe story.
+
+It also exposes a wording error in M5. The paper's title is *shared models* of relative scarcities. On Levin's account the cooperating agents **do** share a model — a low-dimensional one. The magic-square pair also share an encoding: both run sums-to-fifteen. The drop's sentence "Two agents can cooperate at high fidelity on one task while neither models the other at all" is too strong, and it errs in the same direction as "necessarily lossy": it strips out the shared model to make the divergence sharper. The correct form is: **neither models the other's ontology, but both run the same low-dimensional encoding.** **Corrects line 171.** M5's conclusion survives; its mechanism does not.
+
+**H5. The Boar comment.** The top public comment (Boar, 3 December 2026, edited) is one reader's reaction, not expert review, and should be carried as such. It makes six points.
+
+| # | comment's point | does the drop answer it? | fair to the tape? |
+|---|---|---|---|
+| 1 | Levin argues something he cannot test; solipsism; depends how you define mind | §5 and C10 answer the testability half; the definitional and solipsism halves are not addressed anywhere in the drop | fair on the inferential gap; unfair in that Levin marks the position as stance and declines consciousness claims (C11) |
+| 2 | the Platonic-space claim is "a huge jump from nowhere" | no; §0 defers to the prior Agential Gifts drop | half fair: the tape argues the space from the failure of formal models to predict novel competencies (1:06:47–1:10), so it has a motive, not a derivation — "from nowhere" is too strong, "not derived" is right |
+| 3 | he uses "mind" loosely; no link from the senses he claims to the different senses of mind | no; the drop adopts his vocabulary without defining it | fair; the drop's C1 and C7 record the proposal but never pin the term |
+| 4 | if boundaries are vague, how does he disown rocks having hopes and dreams | no | unfair caricature: his continuum is degrees of interiority, and he explicitly disclaims strong consciousness claims; the rock reductio is not entailed |
+| 5 | odd to set consciousness aside while talking about an inner perspective | partly; C11 notes the disclaimer and says it constrains C15–C16, but the tension is registered, not resolved | fair; this is the strongest internal tension in the tape and the drop names it without answering it |
+| 6 | no way from "a useful way to study a system" to "there is a mind here" | yes, squarely: §5 and M2 are this objection | fair, and the drop agrees with it |
+
+**Net on the comment:** it is a competent lay restatement of the drop's own §5 plus three gaps the drop leaves open (definition of mind, derivation of the pattern space, the rock reductio). It is not an expert review and should not be weighed as one; its central point is already the drop's central point.
+
+**H6. What would change these verdicts.**
+
+| # | finding | would change if |
+|---|---|---|
+| F15 | the drop cites one of two companion papers and should cite both | the tape is shown to name the 2022 paper specifically, or the 2023 paper is shown to be the same text |
+| F16 | M6's expandable-versus-budgeted fork is false | the 2023 paper is shown to deny limits on care, or the tape is shown to claim unbounded throughput |
+| F17 | M5's "neither models the other at all" is too strong | a tape span is produced in which Levin says the agents share no encoding at all |
+| F18 | the drop omits the markets chapter and the Platonic-space chapter | the drop is shown to cover either elsewhere in the Canon run, with a citation |
+| F19 | *Selves as Perspectives* is a better-sourced bodhisattva-AI proposal than Goertzel 2004 | Goertzel's 2004 text is produced with the term, or the preprint is shown not to propose AGI |
+
+**Net effect on the drop's verdicts.** C26 moves from UNVERIFIED to MISATTRIBUTED. §3 item 3 moves from an absence-result to an overstatement. C31 moves from MISATTRIBUTED to MISATTRIBUTED-as-quotation but SUPPORTED-as-paraphrase. M2 moves from CRITICAL to DIVERGENCE; M3's critical label narrows to behavioural predictions; M5 and M6 keep the divergence but lose the "critical" and "sharpest" claims, and after H their stated mechanisms are corrected: M5 is a disagreement about shared low-dimensional encodings, not about whether any model is shared; M6 is a disagreement about the ceiling and the slope of care, not about whether one exists. Two coverage gaps are named and not filled — the markets chapter at 55:47 and the Platonic-space chapter at 1:06:47 — and one citation is incomplete: the Entropy paper should be paired with its 2023 BioSystems companion. Nothing in §1's tape quotation is fabricated, and the bow-tie passage, the LLM-epistemics passage, the refusal to bound and the closing continuum passage all survive the pass intact.
